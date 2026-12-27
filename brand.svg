@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Biểu tượng Tủ sách Tú Lê — chữ T và L trong sách mở">
+<defs>
+ <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#377e69"/><stop offset=".5" stop-color="#135247"/><stop offset="1" stop-color="#092e2b"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe7ad"/><stop offset=".46" stop-color="#bc9551"/><stop offset="1" stop-color="#e9c783"/></linearGradient>
+ <linearGradient id="pages" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#fff5d9"/><stop offset="1" stop-color="#e7c98c"/></linearGradient>
+ <linearGradient id="shine" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#fff" stop-opacity=".21"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.6"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#061e1e" flood-opacity=".6"/></filter>
+</defs>
+<rect x="4" y="4" width="120" height="120" rx="31" fill="url(#base)" stroke="#d6bb7c" stroke-width="1.8"/>
+<rect x="8" y="8" width="112" height="112" rx="28" fill="none" stroke="#ffffff" opacity=".17"/>
+<path d="M13 40V31C13 19 23 13 34 13H94C104 13 113 21 114 31C78 22 45 25 13 40" fill="url(#shine)"/>
+<g filter="url(#shadow)">
+ <path d="M18 41C32 36 50 39 64 48C78 39 96 36 110 41V91C92 88 77 92 64 103C51 92 36 88 18 91Z" fill="#082c29" stroke="url(#edge)" stroke-width="3" stroke-linejoin="round"/>
+ <path d="M23 36C39 32 53 36 64 45C75 36 89 32 105 36V85C89 83 75 87 64 97C53 87 39 83 23 85Z" fill="url(#pages)" stroke="#fff3ca" stroke-width="1.1" stroke-linejoin="round"/>
+ <path d="M64 45V97C53 87 39 83 23 85V36C39 32 53 36 64 45" fill="#fff2d0" opacity=".4"/>
+ <path d="M64 46v50" stroke="#b48f4d" stroke-width="2" opacity=".65"/>
+ <!-- Two legible engraved initials, integrated into the pages. -->
+ <path d="M34 48h24v6H49v23h-6V54h-9z" fill="#125548"/>
+ <path d="M73 48h6v23h17v6H73z" fill="#125548"/>
+ <path d="M28 82c10-1 20 2 28 6M72 88c8-4 18-7 28-6" fill="none" stroke="#b49053" stroke-width="1.6" stroke-linecap="round"/>
+ <path d="M90 34v19l6-4 6 4V35" fill="#c7944d"/>
+ <path d="M55 99l9 9 9-9" fill="#f1cf89" stroke="#503d25" stroke-width="1"/>
+</g>
+</svg>
