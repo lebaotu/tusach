@@ -1,8 +1,8 @@
-# Tủ sách Tú Lê v0.4.1
+# Tủ sách Tú Lê v0.4.2
 Phát triển bởi Lê Bảo Tú · Giáo viên Tin học · © 2026 Lê Bảo Tú.
 Ứng dụng tĩnh chạy tại trình duyệt. Không sử dụng API AI, không gửi tài liệu lên máy chủ.
 ## Chạy bản tĩnh
-Giải nén gói ZIP. Thư mục Tu-sach-Tu-Le-v0.4.1 chứa index.html và các tài nguyên cục bộ. Đưa nguyên thư mục lên GitHub Pages hoặc máy chủ HTTP tĩnh. Không cần npm, API key hay server dữ liệu.
+Giải nén gói ZIP. Thư mục Tu-sach-Tu-Le-v0.4.2 chứa index.html và các tài nguyên cục bộ. Đưa nguyên thư mục lên GitHub Pages hoặc máy chủ HTTP tĩnh. Không cần npm, API key hay server dữ liệu.
 Trên MacBook, mở Terminal tại thư mục đã giải nén, chạy:
 ```
 python3 -m http.server 8000
