@@ -1,8 +1,8 @@
-# Tủ sách Tú Lê v0.4.1
+# Tủ sách Tú Lê v0.4.2
 Phát triển bởi Lê Bảo Tú · Giáo viên Tin học · © 2026 Lê Bảo Tú.
 Ứng dụng tĩnh chạy tại trình duyệt. Không sử dụng API AI, không gửi tài liệu lên máy chủ.
 ## Chạy bản tĩnh
-Giải nén gói ZIP. Thư mục Tu-sach-Tu-Le-v0.4.1 chứa index.html và các tài nguyên cục bộ. Đưa nguyên thư mục lên GitHub Pages hoặc máy chủ HTTP tĩnh. Không cần npm, API key hay server dữ liệu.
+Giải nén gói ZIP. Thư mục Tu-sach-Tu-Le-v0.4.2 chứa index.html và các tài nguyên cục bộ. Đưa nguyên thư mục lên GitHub Pages hoặc máy chủ HTTP tĩnh. Không cần npm, API key hay server dữ liệu.
 Trên MacBook, mở Terminal tại thư mục đã giải nén, chạy:
 ```
 python3 -m http.server 8000
@@ -25,3 +25,9 @@ Chromium khung 390×844, 393×852, 820px, máy tính ngang; PDF fixture tiếng 
 - Căn đọc theo chiều cao thực tế hai thanh trên iPad và máy tính, mở đầu mục không bị che. Thông báo chuyển khỏi đầu trang, thêm hoàn tác xóa 5 giây, nút nền Sáng → Giấy ấm → Tối. PDF ghép từ ngắt dòng và đặt tên mục theo tiêu đề nhận diện được; bản gốc vẫn giữ nguyên.
 - Không đổi cơ sở dữ liệu hay dữ liệu người dùng. Trước khi chuyển từ Safari sang biểu tượng màn hình chính hoặc đổi hostname sang GitHub Pages, xuất ZIP dữ liệu riêng, lưu ở Drive riêng tư, nhập bằng Gộp thêm rồi kiểm một vị trí đọc/ghi chú. ZIP bản tĩnh này chỉ là mã ứng dụng.
 - Kiểm thử riêng v0.4.1: Chromium 1280×800 và 820×1180 mở Word thấy trọn đầu mục; cuộn đoạn 20 rồi tải lại, trở lại đúng đoạn ở cả hai khung; 390×844 lưu/đọc PDF với mục theo chương, thanh đáy cách mép 43px, thông báo dưới nội dung đầu trang. Vòng nền 3 trạng thái, xóa/hoàn tác và hết hạn 5 giây đã thử thực tế trên dữ liệu mẫu. Sau khi dừng máy chủ thử, trang mở lại và đọc Word có bảng. Kiểm thử trên thiết bị thật v0.4.1 vẫn do thầy Tú xác nhận.
+
+## Bản 0.4.2
+- Bảng Aa cố định theo nút chỉnh chữ trên iPad/máy tính; giữ sheet iPhone, không sửa dữ liệu sách.
+- Sao lưu & Chuyển máy: ZIP có giờ Việt Nam, trạng thái đã xuất gần nhất trên thiết bị và nhắc thay đổi sách/ghi chú. Hỗ trợ chia sẻ tệp qua Web Share khi trình duyệt cho phép; tải ZIP luôn có sẵn. Thời điểm xuất được ghi khi bấm tải (ứng dụng không kiểm chứng được thư mục đã lưu), hoặc khi chia sẻ thành công. Đổi thiết bị/biểu tượng màn hình chính: xuất ZIP trước; Gộp thêm vẫn giữ sách trùng mã hiện có, không phải đồng bộ hai chiều.
+- Sổ trích dẫn & Ghi chú lọc theo sách, mở đúng đoạn khi xác định được vị trí, xuất Markdown hoặc sao chép. Giữ IndexedDB `tu-sach-tu-le-v1` và định dạng sao lưu `tule-library/1`.
+- Phiên bản bộ nhớ đệm `tu-sach-tu-le-0.4.2`, tài nguyên dùng đường dẫn tương đối; tiêu đề iOS "Tủ sách Tú Lê".
