@@ -1,8 +1,8 @@
-# Tủ sách Tú Lê v0.4.2
+# Tủ sách Tú Lê v0.5.0
 Phát triển bởi Lê Bảo Tú · Giáo viên Tin học · © 2026 Lê Bảo Tú.
 Ứng dụng tĩnh chạy tại trình duyệt. Không sử dụng API AI, không gửi tài liệu lên máy chủ.
 ## Chạy bản tĩnh
-Giải nén gói ZIP. Thư mục Tu-sach-Tu-Le-v0.4.2 chứa index.html và các tài nguyên cục bộ. Đưa nguyên thư mục lên GitHub Pages hoặc máy chủ HTTP tĩnh. Không cần npm, API key hay server dữ liệu.
+Giải nén gói ZIP. Thư mục Tu-sach-Tu-Le-v0.5.0 chứa index.html và các tài nguyên cục bộ. Đưa nguyên thư mục lên GitHub Pages hoặc máy chủ HTTP tĩnh. Không cần npm, API key hay server dữ liệu.
 Trên MacBook, mở Terminal tại thư mục đã giải nén, chạy:
 ```
 python3 -m http.server 8000
@@ -31,3 +31,20 @@ Chromium khung 390×844, 393×852, 820px, máy tính ngang; PDF fixture tiếng 
 - Sao lưu & Chuyển máy: ZIP có giờ Việt Nam, trạng thái đã xuất gần nhất trên thiết bị và nhắc thay đổi sách/ghi chú. Hỗ trợ chia sẻ tệp qua Web Share khi trình duyệt cho phép; tải ZIP luôn có sẵn. Thời điểm xuất được ghi khi bấm tải (ứng dụng không kiểm chứng được thư mục đã lưu), hoặc khi chia sẻ thành công. Đổi thiết bị/biểu tượng màn hình chính: xuất ZIP trước; Gộp thêm vẫn giữ sách trùng mã hiện có, không phải đồng bộ hai chiều.
 - Sổ trích dẫn & Ghi chú lọc theo sách, mở đúng đoạn khi xác định được vị trí, xuất Markdown hoặc sao chép. Giữ IndexedDB `tu-sach-tu-le-v1` và định dạng sao lưu `tule-library/1`.
 - Phiên bản bộ nhớ đệm `tu-sach-tu-le-0.4.2`, tài nguyên dùng đường dẫn tương đối; tiêu đề iOS "Tủ sách Tú Lê".
+
+## Bản 0.5.0 – Không gian của bạn
+
+- Năm chủ đề ứng dụng: Di sản (thư viện xanh), Atelier (biên tập), Sumi (tĩnh giản Nhật), Thiên văn (xanh đêm), Lưu ly (kính nhẹ). Nút bảng màu góc phải thay nút nhập trùng lặp; nút nền Sáng / Giấy ấm / Tối hoạt động độc lập. Không thay logo hay nội dung sách.
+- Mượt / Nhẹ / Tắt; tôn trọng prefers-reduced-motion. Chuyển động ngắn, ưu tiên opacity/transform; không làm mờ nền đọc. Kính chỉ nhẹ ở vùng điều khiển, không yêu cầu hiệu ứng native của iOS.
+- Mỗi 12 giây đổi lời hay trong tủ sách, có tạm dừng và câu tiếp theo. Nguồn cổ điển hiển thị ngay dưới câu, bản dịch diễn ý được ghi rõ; tục ngữ/ca dao lưu truyền được phân biệt với câu suy ngẫm tự soạn. Nội dung có sẵn offline, liên kết nguồn cần mạng.
+- Sửa sheet tên tài liệu dài không khoảng trắng; tiêu đề tối đa ba dòng trong menu, không đẩy nút đóng hay nội dung ra ngoài. Thanh đọc còn hai mũi tên SVG có nhãn trợ năng, tiến độ nhỏ gọn; vẫn tự ẩn khi cuộn và có khoảng cuối trang.
+- 12 lựa chọn font đọc, bao gồm ba font có sẵn trước đây và chín lựa chọn dùng font cục bộ của thiết bị. Nếu không cài font chỉ định, trình duyệt dùng font dự phòng. Không sao chép/phân phối file font hệ thống.
+- Không đổi IndexedDB, schema sao lưu, logo hay dữ liệu người dùng. Chủ đề và mức chuyển động lưu trong tùy chọn, cùng tùy chọn đọc được sao lưu. Cache mới `tu-sach-tu-le-0.5.0`.
+
+### Tham khảo thiết kế (ý tưởng, không sao chép giao diện)
+
+- [Apple HIG – Motion](https://developer.apple.com/design/human-interface-guidelines/motion): phản hồi ngắn, chính xác và giảm chuyển động.
+- [Apple – Liquid Glass](https://developer.apple.com/videos/play/wwdc2025/219/): phân tầng, bo đồng tâm và gợi phản chiếu; bản web chỉ mô phỏng nhẹ bằng CSS.
+- [MUJI – triết lý thiết kế](https://www.muji.com/jp/about/en/): tối giản, vật liệu và khoảng trống.
+- [Penguin Cover Design Award](https://www.penguin.co.uk/about/work-with-us/cover-design-award/what-the-judges-are-looking-for): ưu tiên khả năng đọc tên sách, màu và chữ thống nhất.
+- Nguồn cổ điển: [Luận ngữ](https://ctext.org/analects), [Francis Bacon](https://www.gutenberg.org/ebooks/575), [Marcus Aurelius](https://www.gutenberg.org/ebooks/2680), [Epictetus](https://www.gutenberg.org/ebooks/45109), [Việt Nam phong tục](https://vi.wikisource.org/wiki/Vi%E1%BB%87t_Nam_phong_t%E1%BB%A5c/III.23). Các câu dân gian không có tác giả xác nhận được ghi là lời lưu truyền, không gán tên danh nhân.
